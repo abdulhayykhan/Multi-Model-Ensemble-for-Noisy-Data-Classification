@@ -1,0 +1,156 @@
+{
+  "rows": 41188,
+  "positive_rate_pct": 11.27,
+  "unknown_pct": {
+    "job": 0.8,
+    "marital": 0.19,
+    "education": 4.2,
+    "default": 20.87,
+    "housing": 2.4,
+    "loan": 2.4
+  },
+  "encoded_features": 57,
+  "best_model": "Random Forest",
+  "results": {
+    "Bagging (Decision Trees)": {
+      "CV accuracy": 0.8614,
+      "CV precision": 0.4136,
+      "CV recall": 0.5331,
+      "CV f1": 0.4652,
+      "CV roc_auc": 0.7736,
+      "CV F1 std": 0.0176,
+      "Test Accuracy": 0.8727,
+      "Test Precision": 0.4486,
+      "Test Recall": 0.569,
+      "Test F1": 0.5017,
+      "Test ROC-AUC": 0.7938
+    },
+    "Random Forest": {
+      "CV accuracy": 0.8405,
+      "CV precision": 0.3762,
+      "CV recall": 0.6285,
+      "CV f1": 0.4861,
+      "CV roc_auc": 0.791,
+      "CV F1 std": 0.0089,
+      "Test Accuracy": 0.8666,
+      "Test Precision": 0.4354,
+      "Test Recall": 0.6207,
+      "Test F1": 0.5118,
+      "Test ROC-AUC": 0.8032
+    },
+    "Decision Tree": {
+      "CV accuracy": 0.8555,
+      "CV precision": 0.4061,
+      "CV recall": 0.5851,
+      "CV f1": 0.4782,
+      "CV roc_auc": 0.7825,
+      "CV F1 std": 0.0175,
+      "Test Accuracy": 0.8311,
+      "Test Precision": 0.3626,
+      "Test Recall": 0.6584,
+      "Test F1": 0.4677,
+      "Test ROC-AUC": 0.7987
+    },
+    "Voting (DT + NB + SVM)": {
+      "CV accuracy": 0.8688,
+      "CV precision": 0.4266,
+      "CV recall": 0.476,
+      "CV f1": 0.4498,
+      "CV roc_auc": 0.7852,
+      "CV F1 std": 0.0108,
+      "Test Accuracy": 0.875,
+      "Test Precision": 0.449,
+      "Test Recall": 0.4838,
+      "Test F1": 0.4658,
+      "Test ROC-AUC": 0.7992
+    },
+    "SVM (linear)": {
+      "CV accuracy": 0.825,
+      "CV precision": 0.3447,
+      "CV recall": 0.6131,
+      "CV f1": 0.4412,
+      "CV roc_auc": 0.7867,
+      "CV F1 std": 0.003,
+      "Test Accuracy": 0.8288,
+      "Test Precision": 0.3564,
+      "Test Recall": 0.6444,
+      "Test F1": 0.4589,
+      "Test ROC-AUC": 0.7977
+    },
+    "Naive Bayes": {
+      "CV accuracy": 0.8573,
+      "CV precision": 0.3905,
+      "CV recall": 0.4741,
+      "CV f1": 0.4282,
+      "CV roc_auc": 0.7692,
+      "CV F1 std": 0.0087,
+      "Test Accuracy": 0.8615,
+      "Test Precision": 0.4045,
+      "Test Recall": 0.486,
+      "Test F1": 0.4415,
+      "Test ROC-AUC": 0.7786
+    },
+    "Boosting (AdaBoost)": {
+      "CV accuracy": 0.8996,
+      "CV precision": 0.6641,
+      "CV recall": 0.2241,
+      "CV f1": 0.3344,
+      "CV roc_auc": 0.7926,
+      "CV F1 std": 0.0117,
+      "Test Accuracy": 0.9009,
+      "Test Precision": 0.6657,
+      "Test Recall": 0.2425,
+      "Test F1": 0.3555,
+      "Test ROC-AUC": 0.8096
+    }
+  },
+  "pruning": {
+    "Unpruned": {
+      "Train accuracy": 0.9749,
+      "CV accuracy": 0.8266,
+      "CV F1": 0.3191
+    },
+    "depth=10": {
+      "Train accuracy": 0.841,
+      "CV accuracy": 0.8219,
+      "CV F1": 0.429
+    },
+    "depth=6, leaf=20 (used)": {
+      "Train accuracy": 0.8241,
+      "CV accuracy": 0.8555,
+      "CV F1": 0.4782
+    },
+    "depth=4, leaf=20": {
+      "Train accuracy": 0.8348,
+      "CV accuracy": 0.8348,
+      "CV F1": 0.452
+    },
+    "depth=3, leaf=50": {
+      "Train accuracy": 0.8344,
+      "CV accuracy": 0.8344,
+      "CV F1": 0.4477
+    }
+  },
+  "svm_c": {
+    "0.001": {
+      "Train accuracy": 0.8177,
+      "CV accuracy": 0.8153,
+      "CV F1": 0.4329
+    },
+    "0.01": {
+      "Train accuracy": 0.8246,
+      "CV accuracy": 0.8245,
+      "CV F1": 0.4412
+    },
+    "0.1": {
+      "Train accuracy": 0.8258,
+      "CV accuracy": 0.825,
+      "CV F1": 0.4412
+    },
+    "1.0": {
+      "Train accuracy": 0.8258,
+      "CV accuracy": 0.8251,
+      "CV F1": 0.4413
+    }
+  }
+}

@@ -1,0 +1,8 @@
+Model,CV F1,Test Accuracy,Test Precision,Test Recall,Test F1,Test ROC-AUC
+Random Forest,0.4861,0.8666,0.4354,0.6207,0.5118,0.8032
+Bagging (Decision Trees),0.4652,0.8727,0.4486,0.569,0.5017,0.7938
+Decision Tree,0.4782,0.8311,0.3626,0.6584,0.4677,0.7987
+Voting (DT + NB + SVM),0.4498,0.875,0.449,0.4838,0.4658,0.7992
+SVM (linear),0.4412,0.8288,0.3564,0.6444,0.4589,0.7977
+Naive Bayes,0.4282,0.8615,0.4045,0.486,0.4415,0.7786
+Boosting (AdaBoost),0.3344,0.9009,0.6657,0.2425,0.3555,0.8096
